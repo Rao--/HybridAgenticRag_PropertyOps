@@ -1,0 +1,3 @@
+work_order_id,asset_id,issue_summary,reviewed_resolution,status
+northstar-maple-grove-wo-1001,northstar-maple-grove-dishwasher-305,Bosch E24 and standing water,Cleaned filter and inspected drain hose before verifying a complete drain cycle,reviewed
+northstar-maple-grove-wo-1002,northstar-maple-grove-dishwasher-305,Intermittent drain pump noise,Removed debris from sump and verified pump operation through two cycles,reviewed

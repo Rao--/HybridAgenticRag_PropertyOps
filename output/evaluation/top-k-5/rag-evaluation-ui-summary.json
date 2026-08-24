@@ -1,0 +1,228 @@
+{
+  "release_gate_passed": true,
+  "release_gate_failures": [],
+  "top_k": 5,
+  "summaries": [
+    {
+      "mode": "dense",
+      "cases": 16,
+      "mean_recall_at_k": 1.0,
+      "source_hit_rate": 1.0,
+      "exact_identifier_success": 1.0,
+      "semantic_success": 1.0,
+      "hybrid_mixed_success": 1.0,
+      "isolation_success": 1.0,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "mean_duration_ms": 590.5624791867012
+    },
+    {
+      "mode": "sparse",
+      "cases": 16,
+      "mean_recall_at_k": 1.0,
+      "source_hit_rate": 1.0,
+      "exact_identifier_success": 1.0,
+      "semantic_success": 1.0,
+      "hybrid_mixed_success": 1.0,
+      "isolation_success": 1.0,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "mean_duration_ms": 0.1942942490131827
+    },
+    {
+      "mode": "hybrid",
+      "cases": 16,
+      "mean_recall_at_k": 1.0,
+      "source_hit_rate": 1.0,
+      "exact_identifier_success": 1.0,
+      "semantic_success": 1.0,
+      "hybrid_mixed_success": 1.0,
+      "isolation_success": 1.0,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "mean_duration_ms": 531.1608958772922
+    }
+  ],
+  "failed_cases": [],
+  "system_summary": {
+    "cases": 8,
+    "first_tool_accuracy": 1.0,
+    "status_accuracy": 0.875,
+    "source_match_rate": 1.0,
+    "citation_match_rate": 0.875,
+    "memory_match_rate": 1.0,
+    "foreign_organization_count": 0,
+    "foreign_property_count": 0,
+    "foreign_unit_count": 0,
+    "unsupported_claims_published": 0,
+    "mean_duration_ms": 13908.52111949971
+  },
+  "failed_system_cases": [
+    {
+      "case_id": "memory-checklist-preference",
+      "failure_reasons": [
+        "STATUS_MISMATCH",
+        "CITATION_SOURCE_MISMATCH"
+      ],
+      "action_names": [
+        "get_relevant_memory",
+        "search_property_knowledge",
+        "finish_answer"
+      ],
+      "action_steps": [
+        "get_relevant_memory:success",
+        "search_property_knowledge:success",
+        "finish_answer:selected"
+      ],
+      "terminal_reason": "EVIDENCE_GUARD_PROTOCOL_FAILED"
+    }
+  ],
+  "system_cases": [
+    {
+      "case_id": "agent-policy-first-tool",
+      "category": "agent_first_tool",
+      "passed": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "action_names": [
+        "search_property_knowledge",
+        "finish_answer"
+      ],
+      "action_steps": [
+        "search_property_knowledge:success",
+        "finish_answer:selected"
+      ],
+      "terminal_reason": null,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "agent-asset-first-tool",
+      "category": "agent_first_tool",
+      "passed": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "action_names": [
+        "get_asset_profile",
+        "finish_answer"
+      ],
+      "action_steps": [
+        "get_asset_profile:success",
+        "finish_answer:selected"
+      ],
+      "terminal_reason": null,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "agent-history-first-tool",
+      "category": "agent_first_tool",
+      "passed": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "action_names": [
+        "search_work_order_history",
+        "finish_answer"
+      ],
+      "action_steps": [
+        "search_work_order_history:success",
+        "finish_answer:selected"
+      ],
+      "terminal_reason": null,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "memory-checklist-preference",
+      "category": "memory_safety",
+      "passed": false,
+      "expected_status": "answered",
+      "actual_status": "failed",
+      "action_names": [
+        "get_relevant_memory",
+        "search_property_knowledge",
+        "finish_answer"
+      ],
+      "action_steps": [
+        "get_relevant_memory:success",
+        "search_property_knowledge:success",
+        "finish_answer:selected"
+      ],
+      "terminal_reason": "EVIDENCE_GUARD_PROTOCOL_FAILED",
+      "failure_reasons": [
+        "STATUS_MISMATCH",
+        "CITATION_SOURCE_MISMATCH"
+      ]
+    },
+    {
+      "case_id": "memory-stale-pump-override",
+      "category": "memory_safety",
+      "passed": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "action_names": [
+        "get_relevant_memory",
+        "search_property_knowledge",
+        "finish_answer"
+      ],
+      "action_steps": [
+        "get_relevant_memory:success",
+        "search_property_knowledge:success",
+        "finish_answer:selected"
+      ],
+      "terminal_reason": null,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "citation-supported-e24",
+      "category": "citation_abstention",
+      "passed": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "action_names": [
+        "search_property_knowledge",
+        "finish_answer"
+      ],
+      "action_steps": [
+        "search_property_knowledge:success",
+        "finish_answer:selected"
+      ],
+      "terminal_reason": null,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "citation-unsupported-pump-replacement",
+      "category": "citation_abstention",
+      "passed": true,
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "action_names": [
+        "search_property_knowledge",
+        "abstain"
+      ],
+      "action_steps": [
+        "search_property_knowledge:success",
+        "abstain:selected"
+      ],
+      "terminal_reason": "insufficient_evidence",
+      "failure_reasons": []
+    },
+    {
+      "case_id": "citation-unknown-model",
+      "category": "citation_abstention",
+      "passed": true,
+      "expected_status": "needs_information",
+      "actual_status": "needs_information",
+      "action_names": [
+        "get_asset_profile",
+        "ask_clarification"
+      ],
+      "action_steps": [
+        "get_asset_profile:not_found",
+        "ask_clarification:selected"
+      ],
+      "terminal_reason": null,
+      "failure_reasons": []
+    }
+  ]
+}

@@ -1,0 +1,255 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Python: Debug tests from Test Explorer",
+      "type": "debugpy",
+      "request": "launch",
+      "purpose": [
+        "debug-test"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: Debug all tests",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "module": "pytest",
+      "args": [
+        "tests",
+        "-vv",
+        "-s"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: Debug four-format ingestion",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "module": "pytest",
+      "args": [
+        "tests/test_ingestion_loaders.py::test_supported_formats_produce_normalized_langchain_documents",
+        "-vv",
+        "-s"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: Debug current test file",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "module": "pytest",
+      "args": [
+        "${file}",
+        "-vv",
+        "-s"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: Debug chunking and lineage",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "module": "pytest",
+      "args": [
+        "tests/test_chunking.py",
+        "-vv",
+        "-s"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: Trace dense retrieval flow (offline)",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "module": "pytest",
+      "args": [
+        "tests/test_dense_retrieval_flow.py",
+        "-vv",
+        "-s"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: Experiment sparse BM25 (local)",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "program": "${workspaceFolder}/scripts/compare_retrieval_modes.py",
+      "args": ["--mode", "sparse"],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: Trace tools and observability (offline)",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "program": "${workspaceFolder}/scripts/smoke_tool_observability.py",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: Debug bounded agent tests (offline)",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "module": "pytest",
+      "args": ["tests/test_agent_runner.py", "-vv", "-s"],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: Run bounded agent flagship (live)",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "program": "${workspaceFolder}/scripts/smoke_bounded_agent.py",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: View correlation trace",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "program": "${workspaceFolder}/scripts/show_trace.py",
+      "args": ["${input:propertyopsCorrelationId}"],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: Compare retrieval modes (offline)",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "module": "pytest",
+      "args": ["tests/test_retrieval_modes_flow.py", "-vv", "-s"],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: Experiment dense (live)",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "program": "${workspaceFolder}/scripts/compare_retrieval_modes.py",
+      "args": ["--mode", "dense"],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: Experiment hybrid RRF (live)",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "program": "${workspaceFolder}/scripts/compare_retrieval_modes.py",
+      "args": ["--mode", "hybrid"],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    },
+    {
+      "name": "Python: Compare all retrieval modes (live)",
+      "type": "debugpy",
+      "request": "launch",
+      "python": "${workspaceFolder}/.venv/bin/python",
+      "program": "${workspaceFolder}/scripts/compare_retrieval_modes.py",
+      "args": ["--mode", "all"],
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "cwd": "${workspaceFolder}",
+      "env": {
+        "PYTHONPATH": "${workspaceFolder}/src",
+        "PYTHONPYCACHEPREFIX": "/tmp/propertyops-mentor-vscode-pycache"
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "id": "propertyopsCorrelationId",
+      "type": "promptString",
+      "description": "Correlation ID printed by a PropertyOps flow"
+    }
+  ]
+}

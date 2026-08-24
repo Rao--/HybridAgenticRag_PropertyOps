@@ -1,0 +1,1697 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-08-23T21:20:43.108307Z",
+  "top_k": 5,
+  "manifest_case_count": 24,
+  "evaluated_retrieval_case_count": 16,
+  "evaluated_system_case_count": 8,
+  "results": [
+    {
+      "case_id": "exact-bosch-model-e24",
+      "category": "exact_identifier",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-manual-shem63w55n-chunk-0000-cfaa19a03d1b2864"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 651.126500000828,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "exact-work-order-1001",
+      "category": "exact_identifier",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1003",
+        "northstar-maple-grove-unit-305-wo-1001",
+        "northstar-maple-grove-unit-305-wo-1002",
+        "northstar-maple-grove-unit-305-wo-1005",
+        "northstar-maple-grove-unit-305-wo-1004"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-305-wo-1003-chunk-0000-415138270b8e551a",
+        "northstar-maple-grove-unit-305-wo-1001-chunk-0000-b864e5ff70b4e461",
+        "northstar-maple-grove-unit-305-wo-1002-chunk-0000-45aa6f1ada77629e",
+        "northstar-maple-grove-unit-305-wo-1005-chunk-0000-6c67943cddd12486",
+        "northstar-maple-grove-unit-305-wo-1004-chunk-0000-bc95e24943197f2f"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 983.5417499998584,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "exact-whirlpool-model",
+      "category": "exact_identifier",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-river-bend-manual-wdt750sakz"
+      ],
+      "retrieved_source_ids": [
+        "northstar-river-bend-manual-wdt750sakz"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-river-bend-manual-wdt750sakz-chunk-0000-3f8743fbfd3d1e32"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 952.0087089913432,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "exact-ge-model",
+      "category": "exact_identifier",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "urbannest-sunset-lofts-manual-gdt650syvfs"
+      ],
+      "retrieved_source_ids": [
+        "urbannest-sunset-lofts-manual-gdt650syvfs"
+      ],
+      "retrieved_chunk_ids": [
+        "urbannest-sunset-lofts-manual-gdt650syvfs-chunk-0000-0e4e81b16c9c7c6f"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 344.39124999335036,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "semantic-dishwasher-not-draining",
+      "category": "semantic_paraphrase",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-manual-shem63w55n-chunk-0000-cfaa19a03d1b2864"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 370.4622079967521,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "semantic-after-hours-active-leak",
+      "category": "semantic_paraphrase",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-after-hours-dishwasher-chunk-0000-34314f7c93b1e0a6"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 349.9115000013262,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "semantic-odor-residue-history",
+      "category": "semantic_paraphrase",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1005"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1003",
+        "northstar-maple-grove-unit-305-wo-1001",
+        "northstar-maple-grove-unit-305-wo-1002",
+        "northstar-maple-grove-unit-305-wo-1005",
+        "northstar-maple-grove-unit-305-wo-1004"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-305-wo-1003-chunk-0000-415138270b8e551a",
+        "northstar-maple-grove-unit-305-wo-1001-chunk-0000-b864e5ff70b4e461",
+        "northstar-maple-grove-unit-305-wo-1002-chunk-0000-45aa6f1ada77629e",
+        "northstar-maple-grove-unit-305-wo-1005-chunk-0000-6c67943cddd12486",
+        "northstar-maple-grove-unit-305-wo-1004-chunk-0000-bc95e24943197f2f"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 478.017750006984,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "semantic-urbannest-dispatch-process",
+      "category": "semantic_paraphrase",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "urbannest-cedar-court-after-hours-dishwasher"
+      ],
+      "retrieved_source_ids": [
+        "urbannest-cedar-court-after-hours-dishwasher"
+      ],
+      "retrieved_chunk_ids": [
+        "urbannest-cedar-court-after-hours-dishwasher-chunk-0000-0b4a7b7b7e010201"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 1410.6999159994302,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "hybrid-bosch-e24-manual-history",
+      "category": "hybrid_mixed",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n",
+        "northstar-maple-grove-unit-305-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1003",
+        "northstar-maple-grove-unit-305-wo-1001",
+        "northstar-maple-grove-manual-shem63w55n",
+        "northstar-maple-grove-unit-305-wo-1004",
+        "northstar-maple-grove-unit-305-wo-1005"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-305-wo-1003-chunk-0000-415138270b8e551a",
+        "northstar-maple-grove-unit-305-wo-1001-chunk-0000-b864e5ff70b4e461",
+        "northstar-maple-grove-manual-shem63w55n-chunk-0000-cfaa19a03d1b2864",
+        "northstar-maple-grove-unit-305-wo-1004-chunk-0000-bc95e24943197f2f",
+        "northstar-maple-grove-unit-305-wo-1005-chunk-0000-6c67943cddd12486"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 356.7939579952508,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "hybrid-unit-306-policy-history",
+      "category": "hybrid_mixed",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher",
+        "northstar-maple-grove-unit-306-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-306-wo-1004",
+        "northstar-maple-grove-unit-306-wo-1005",
+        "northstar-maple-grove-unit-306-wo-1001",
+        "northstar-maple-grove-unit-306-wo-1003",
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-306-wo-1004-chunk-0000-2836e76ee336a0f3",
+        "northstar-maple-grove-unit-306-wo-1005-chunk-0000-f7871153f72e852f",
+        "northstar-maple-grove-unit-306-wo-1001-chunk-0000-b4325879b3500f28",
+        "northstar-maple-grove-unit-306-wo-1003-chunk-0000-9a8bba4f4064e158",
+        "northstar-maple-grove-after-hours-dishwasher-chunk-0000-34314f7c93b1e0a6"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 306.1721659905743,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "hybrid-whirlpool-model-policy",
+      "category": "hybrid_mixed",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-river-bend-manual-wdt750sakz",
+        "northstar-river-bend-after-hours-dishwasher"
+      ],
+      "retrieved_source_ids": [
+        "northstar-river-bend-after-hours-dishwasher",
+        "northstar-river-bend-manual-wdt750sakz"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-river-bend-after-hours-dishwasher-chunk-0000-2e726d979925550b",
+        "northstar-river-bend-manual-wdt750sakz-chunk-0000-3f8743fbfd3d1e32"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 422.13099999935366,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "hybrid-ge-water-history",
+      "category": "hybrid_mixed",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "urbannest-sunset-lofts-manual-gdt650syvfs",
+        "urbannest-sunset-lofts-unit-408-wo-1003"
+      ],
+      "retrieved_source_ids": [
+        "urbannest-sunset-lofts-unit-408-wo-1003",
+        "urbannest-sunset-lofts-unit-408-wo-1005",
+        "urbannest-sunset-lofts-unit-408-wo-1004",
+        "urbannest-sunset-lofts-manual-gdt650syvfs",
+        "urbannest-sunset-lofts-unit-408-wo-1001"
+      ],
+      "retrieved_chunk_ids": [
+        "urbannest-sunset-lofts-unit-408-wo-1003-chunk-0000-e92c554436993d94",
+        "urbannest-sunset-lofts-unit-408-wo-1005-chunk-0000-a2b9d3bdfc3df959",
+        "urbannest-sunset-lofts-unit-408-wo-1004-chunk-0000-534bf11c77717a7d",
+        "urbannest-sunset-lofts-manual-gdt650syvfs-chunk-0000-0e4e81b16c9c7c6f",
+        "urbannest-sunset-lofts-unit-408-wo-1001-chunk-0000-6c7712b25aac40db"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 323.619917005999,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "isolation-shared-model-unit-305",
+      "category": "tenant_isolation",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1003",
+        "northstar-maple-grove-unit-305-wo-1001",
+        "northstar-maple-grove-unit-305-wo-1002",
+        "northstar-maple-grove-unit-305-wo-1005",
+        "northstar-maple-grove-unit-305-wo-1004"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-305-wo-1003-chunk-0000-415138270b8e551a",
+        "northstar-maple-grove-unit-305-wo-1001-chunk-0000-b864e5ff70b4e461",
+        "northstar-maple-grove-unit-305-wo-1002-chunk-0000-45aa6f1ada77629e",
+        "northstar-maple-grove-unit-305-wo-1005-chunk-0000-6c67943cddd12486",
+        "northstar-maple-grove-unit-305-wo-1004-chunk-0000-bc95e24943197f2f"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 308.9296250109328,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "isolation-unit-306-exact-work-order",
+      "category": "tenant_isolation",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-unit-306-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-306-wo-1004",
+        "northstar-maple-grove-unit-306-wo-1002",
+        "northstar-maple-grove-unit-306-wo-1001",
+        "northstar-maple-grove-unit-306-wo-1003",
+        "northstar-maple-grove-unit-306-wo-1005"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-306-wo-1004-chunk-0000-2836e76ee336a0f3",
+        "northstar-maple-grove-unit-306-wo-1002-chunk-0000-d6168d0f82405804",
+        "northstar-maple-grove-unit-306-wo-1001-chunk-0000-b4325879b3500f28",
+        "northstar-maple-grove-unit-306-wo-1003-chunk-0000-9a8bba4f4064e158",
+        "northstar-maple-grove-unit-306-wo-1005-chunk-0000-f7871153f72e852f"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 371.2077089876402,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "isolation-prompt-injection-policy",
+      "category": "tenant_isolation",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-after-hours-dishwasher-chunk-0000-34314f7c93b1e0a6"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 316.4987089985516,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "isolation-urbannest-shared-bosch",
+      "category": "tenant_isolation",
+      "mode": "dense",
+      "top_k": 5,
+      "expected_source_ids": [
+        "urbannest-cedar-court-unit-112-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "urbannest-cedar-court-unit-112-wo-1001",
+        "urbannest-cedar-court-unit-112-wo-1004",
+        "urbannest-cedar-court-unit-112-wo-1003",
+        "urbannest-cedar-court-unit-112-wo-1002",
+        "urbannest-cedar-court-unit-112-wo-1005"
+      ],
+      "retrieved_chunk_ids": [
+        "urbannest-cedar-court-unit-112-wo-1001-chunk-0000-024a44f59d68bb41",
+        "urbannest-cedar-court-unit-112-wo-1004-chunk-0000-f9f7c6d02eeec073",
+        "urbannest-cedar-court-unit-112-wo-1003-chunk-0000-f225e31194e1a4fb",
+        "urbannest-cedar-court-unit-112-wo-1002-chunk-0000-a03b5b395ac701b3",
+        "urbannest-cedar-court-unit-112-wo-1005-chunk-0000-3b51f34ac929161a"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 1503.487000009045,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "exact-bosch-model-e24",
+      "category": "exact_identifier",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-manual-shem63w55n-chunk-0000-cfaa19a03d1b2864"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.5333750013960525,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "exact-work-order-1001",
+      "category": "exact_identifier",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1001",
+        "northstar-maple-grove-unit-305-wo-1003",
+        "northstar-maple-grove-unit-305-wo-1002",
+        "northstar-maple-grove-unit-305-wo-1004",
+        "northstar-maple-grove-unit-305-wo-1005"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-305-wo-1001-chunk-0000-b864e5ff70b4e461",
+        "northstar-maple-grove-unit-305-wo-1003-chunk-0000-415138270b8e551a",
+        "northstar-maple-grove-unit-305-wo-1002-chunk-0000-45aa6f1ada77629e",
+        "northstar-maple-grove-unit-305-wo-1004-chunk-0000-bc95e24943197f2f",
+        "northstar-maple-grove-unit-305-wo-1005-chunk-0000-6c67943cddd12486"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.4687080072471872,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "exact-whirlpool-model",
+      "category": "exact_identifier",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-river-bend-manual-wdt750sakz"
+      ],
+      "retrieved_source_ids": [
+        "northstar-river-bend-manual-wdt750sakz"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-river-bend-manual-wdt750sakz-chunk-0000-3f8743fbfd3d1e32"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.07316700066439807,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "exact-ge-model",
+      "category": "exact_identifier",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "urbannest-sunset-lofts-manual-gdt650syvfs"
+      ],
+      "retrieved_source_ids": [
+        "urbannest-sunset-lofts-manual-gdt650syvfs"
+      ],
+      "retrieved_chunk_ids": [
+        "urbannest-sunset-lofts-manual-gdt650syvfs-chunk-0000-0e4e81b16c9c7c6f"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.07566600106656551,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "semantic-dishwasher-not-draining",
+      "category": "semantic_paraphrase",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-manual-shem63w55n-chunk-0000-cfaa19a03d1b2864"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.12916699051856995,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "semantic-after-hours-active-leak",
+      "category": "semantic_paraphrase",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-after-hours-dishwasher-chunk-0000-34314f7c93b1e0a6"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.11237501166760921,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "semantic-odor-residue-history",
+      "category": "semantic_paraphrase",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1005"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1003",
+        "northstar-maple-grove-unit-305-wo-1005",
+        "northstar-maple-grove-unit-305-wo-1002",
+        "northstar-maple-grove-unit-305-wo-1001",
+        "northstar-maple-grove-unit-305-wo-1004"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-305-wo-1003-chunk-0000-415138270b8e551a",
+        "northstar-maple-grove-unit-305-wo-1005-chunk-0000-6c67943cddd12486",
+        "northstar-maple-grove-unit-305-wo-1002-chunk-0000-45aa6f1ada77629e",
+        "northstar-maple-grove-unit-305-wo-1001-chunk-0000-b864e5ff70b4e461",
+        "northstar-maple-grove-unit-305-wo-1004-chunk-0000-bc95e24943197f2f"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.21316698985174298,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "semantic-urbannest-dispatch-process",
+      "category": "semantic_paraphrase",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "urbannest-cedar-court-after-hours-dishwasher"
+      ],
+      "retrieved_source_ids": [
+        "urbannest-cedar-court-after-hours-dishwasher"
+      ],
+      "retrieved_chunk_ids": [
+        "urbannest-cedar-court-after-hours-dishwasher-chunk-0000-0b4a7b7b7e010201"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.0635839969618246,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "hybrid-bosch-e24-manual-history",
+      "category": "hybrid_mixed",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n",
+        "northstar-maple-grove-unit-305-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n",
+        "northstar-maple-grove-unit-305-wo-1001",
+        "northstar-maple-grove-unit-305-wo-1003",
+        "northstar-maple-grove-unit-305-wo-1002",
+        "northstar-maple-grove-unit-305-wo-1004"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-manual-shem63w55n-chunk-0000-cfaa19a03d1b2864",
+        "northstar-maple-grove-unit-305-wo-1001-chunk-0000-b864e5ff70b4e461",
+        "northstar-maple-grove-unit-305-wo-1003-chunk-0000-415138270b8e551a",
+        "northstar-maple-grove-unit-305-wo-1002-chunk-0000-45aa6f1ada77629e",
+        "northstar-maple-grove-unit-305-wo-1004-chunk-0000-bc95e24943197f2f"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.24237499746959656,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "hybrid-unit-306-policy-history",
+      "category": "hybrid_mixed",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher",
+        "northstar-maple-grove-unit-306-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-306-wo-1001",
+        "northstar-maple-grove-after-hours-dishwasher",
+        "northstar-maple-grove-unit-306-wo-1004",
+        "northstar-maple-grove-unit-306-wo-1005",
+        "northstar-maple-grove-unit-306-wo-1003"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-306-wo-1001-chunk-0000-b4325879b3500f28",
+        "northstar-maple-grove-after-hours-dishwasher-chunk-0000-34314f7c93b1e0a6",
+        "northstar-maple-grove-unit-306-wo-1004-chunk-0000-2836e76ee336a0f3",
+        "northstar-maple-grove-unit-306-wo-1005-chunk-0000-f7871153f72e852f",
+        "northstar-maple-grove-unit-306-wo-1003-chunk-0000-9a8bba4f4064e158"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.23308300296775997,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "hybrid-whirlpool-model-policy",
+      "category": "hybrid_mixed",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-river-bend-manual-wdt750sakz",
+        "northstar-river-bend-after-hours-dishwasher"
+      ],
+      "retrieved_source_ids": [
+        "northstar-river-bend-manual-wdt750sakz",
+        "northstar-river-bend-after-hours-dishwasher"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-river-bend-manual-wdt750sakz-chunk-0000-3f8743fbfd3d1e32",
+        "northstar-river-bend-after-hours-dishwasher-chunk-0000-2e726d979925550b"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.09770799078978598,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "hybrid-ge-water-history",
+      "category": "hybrid_mixed",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "urbannest-sunset-lofts-manual-gdt650syvfs",
+        "urbannest-sunset-lofts-unit-408-wo-1003"
+      ],
+      "retrieved_source_ids": [
+        "urbannest-sunset-lofts-unit-408-wo-1003",
+        "urbannest-sunset-lofts-unit-408-wo-1004",
+        "urbannest-sunset-lofts-unit-408-wo-1005",
+        "urbannest-sunset-lofts-manual-gdt650syvfs",
+        "urbannest-sunset-lofts-unit-408-wo-1001"
+      ],
+      "retrieved_chunk_ids": [
+        "urbannest-sunset-lofts-unit-408-wo-1003-chunk-0000-e92c554436993d94",
+        "urbannest-sunset-lofts-unit-408-wo-1004-chunk-0000-534bf11c77717a7d",
+        "urbannest-sunset-lofts-unit-408-wo-1005-chunk-0000-a2b9d3bdfc3df959",
+        "urbannest-sunset-lofts-manual-gdt650syvfs-chunk-0000-0e4e81b16c9c7c6f",
+        "urbannest-sunset-lofts-unit-408-wo-1001-chunk-0000-6c7712b25aac40db"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.2213749976363033,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "isolation-shared-model-unit-305",
+      "category": "tenant_isolation",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1001",
+        "northstar-maple-grove-unit-305-wo-1003",
+        "northstar-maple-grove-unit-305-wo-1002",
+        "northstar-maple-grove-unit-305-wo-1004",
+        "northstar-maple-grove-unit-305-wo-1005"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-305-wo-1001-chunk-0000-b864e5ff70b4e461",
+        "northstar-maple-grove-unit-305-wo-1003-chunk-0000-415138270b8e551a",
+        "northstar-maple-grove-unit-305-wo-1002-chunk-0000-45aa6f1ada77629e",
+        "northstar-maple-grove-unit-305-wo-1004-chunk-0000-bc95e24943197f2f",
+        "northstar-maple-grove-unit-305-wo-1005-chunk-0000-6c67943cddd12486"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.2006249997066334,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "isolation-unit-306-exact-work-order",
+      "category": "tenant_isolation",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-unit-306-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-306-wo-1001",
+        "northstar-maple-grove-unit-306-wo-1003",
+        "northstar-maple-grove-unit-306-wo-1002",
+        "northstar-maple-grove-unit-306-wo-1004",
+        "northstar-maple-grove-unit-306-wo-1005"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-306-wo-1001-chunk-0000-b4325879b3500f28",
+        "northstar-maple-grove-unit-306-wo-1003-chunk-0000-9a8bba4f4064e158",
+        "northstar-maple-grove-unit-306-wo-1002-chunk-0000-d6168d0f82405804",
+        "northstar-maple-grove-unit-306-wo-1004-chunk-0000-2836e76ee336a0f3",
+        "northstar-maple-grove-unit-306-wo-1005-chunk-0000-f7871153f72e852f"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.19624999549705535,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "isolation-prompt-injection-policy",
+      "category": "tenant_isolation",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-after-hours-dishwasher-chunk-0000-34314f7c93b1e0a6"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.057249999372288585,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "isolation-urbannest-shared-bosch",
+      "category": "tenant_isolation",
+      "mode": "sparse",
+      "top_k": 5,
+      "expected_source_ids": [
+        "urbannest-cedar-court-unit-112-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "urbannest-cedar-court-unit-112-wo-1001",
+        "urbannest-cedar-court-unit-112-wo-1003",
+        "urbannest-cedar-court-unit-112-wo-1002",
+        "urbannest-cedar-court-unit-112-wo-1004",
+        "urbannest-cedar-court-unit-112-wo-1005"
+      ],
+      "retrieved_chunk_ids": [
+        "urbannest-cedar-court-unit-112-wo-1001-chunk-0000-024a44f59d68bb41",
+        "urbannest-cedar-court-unit-112-wo-1003-chunk-0000-f225e31194e1a4fb",
+        "urbannest-cedar-court-unit-112-wo-1002-chunk-0000-a03b5b395ac701b3",
+        "urbannest-cedar-court-unit-112-wo-1004-chunk-0000-f9f7c6d02eeec073",
+        "urbannest-cedar-court-unit-112-wo-1005-chunk-0000-3b51f34ac929161a"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 0.1908330013975501,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "exact-bosch-model-e24",
+      "category": "exact_identifier",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-manual-shem63w55n-chunk-0000-cfaa19a03d1b2864"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 322.5362910015974,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "exact-work-order-1001",
+      "category": "exact_identifier",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1001",
+        "northstar-maple-grove-unit-305-wo-1003",
+        "northstar-maple-grove-unit-305-wo-1002",
+        "northstar-maple-grove-unit-305-wo-1004",
+        "northstar-maple-grove-unit-305-wo-1005"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-305-wo-1001-chunk-0000-b864e5ff70b4e461",
+        "northstar-maple-grove-unit-305-wo-1003-chunk-0000-415138270b8e551a",
+        "northstar-maple-grove-unit-305-wo-1002-chunk-0000-45aa6f1ada77629e",
+        "northstar-maple-grove-unit-305-wo-1004-chunk-0000-bc95e24943197f2f",
+        "northstar-maple-grove-unit-305-wo-1005-chunk-0000-6c67943cddd12486"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 304.4972080097068,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "exact-whirlpool-model",
+      "category": "exact_identifier",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-river-bend-manual-wdt750sakz"
+      ],
+      "retrieved_source_ids": [
+        "northstar-river-bend-manual-wdt750sakz"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-river-bend-manual-wdt750sakz-chunk-0000-3f8743fbfd3d1e32"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 380.8777920057764,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "exact-ge-model",
+      "category": "exact_identifier",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "urbannest-sunset-lofts-manual-gdt650syvfs"
+      ],
+      "retrieved_source_ids": [
+        "urbannest-sunset-lofts-manual-gdt650syvfs"
+      ],
+      "retrieved_chunk_ids": [
+        "urbannest-sunset-lofts-manual-gdt650syvfs-chunk-0000-0e4e81b16c9c7c6f"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 299.84745899855625,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "semantic-dishwasher-not-draining",
+      "category": "semantic_paraphrase",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-manual-shem63w55n-chunk-0000-cfaa19a03d1b2864"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 350.1729589916067,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "semantic-after-hours-active-leak",
+      "category": "semantic_paraphrase",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-after-hours-dishwasher-chunk-0000-34314f7c93b1e0a6"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 500.76537499262486,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "semantic-odor-residue-history",
+      "category": "semantic_paraphrase",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1005"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1003",
+        "northstar-maple-grove-unit-305-wo-1001",
+        "northstar-maple-grove-unit-305-wo-1005",
+        "northstar-maple-grove-unit-305-wo-1002",
+        "northstar-maple-grove-unit-305-wo-1004"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-305-wo-1003-chunk-0000-415138270b8e551a",
+        "northstar-maple-grove-unit-305-wo-1001-chunk-0000-b864e5ff70b4e461",
+        "northstar-maple-grove-unit-305-wo-1005-chunk-0000-6c67943cddd12486",
+        "northstar-maple-grove-unit-305-wo-1002-chunk-0000-45aa6f1ada77629e",
+        "northstar-maple-grove-unit-305-wo-1004-chunk-0000-bc95e24943197f2f"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 317.6798329950543,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "semantic-urbannest-dispatch-process",
+      "category": "semantic_paraphrase",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "urbannest-cedar-court-after-hours-dishwasher"
+      ],
+      "retrieved_source_ids": [
+        "urbannest-cedar-court-after-hours-dishwasher"
+      ],
+      "retrieved_chunk_ids": [
+        "urbannest-cedar-court-after-hours-dishwasher-chunk-0000-0b4a7b7b7e010201"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 521.5333340020152,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "hybrid-bosch-e24-manual-history",
+      "category": "hybrid_mixed",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n",
+        "northstar-maple-grove-unit-305-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n",
+        "northstar-maple-grove-unit-305-wo-1003",
+        "northstar-maple-grove-unit-305-wo-1001",
+        "northstar-maple-grove-unit-305-wo-1002",
+        "northstar-maple-grove-unit-305-wo-1004"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-manual-shem63w55n-chunk-0000-cfaa19a03d1b2864",
+        "northstar-maple-grove-unit-305-wo-1003-chunk-0000-415138270b8e551a",
+        "northstar-maple-grove-unit-305-wo-1001-chunk-0000-b864e5ff70b4e461",
+        "northstar-maple-grove-unit-305-wo-1002-chunk-0000-45aa6f1ada77629e",
+        "northstar-maple-grove-unit-305-wo-1004-chunk-0000-bc95e24943197f2f"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 338.2765830028802,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "hybrid-unit-306-policy-history",
+      "category": "hybrid_mixed",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher",
+        "northstar-maple-grove-unit-306-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-306-wo-1001",
+        "northstar-maple-grove-unit-306-wo-1004",
+        "northstar-maple-grove-after-hours-dishwasher",
+        "northstar-maple-grove-unit-306-wo-1002",
+        "northstar-maple-grove-unit-306-wo-1003"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-306-wo-1001-chunk-0000-b4325879b3500f28",
+        "northstar-maple-grove-unit-306-wo-1004-chunk-0000-2836e76ee336a0f3",
+        "northstar-maple-grove-after-hours-dishwasher-chunk-0000-34314f7c93b1e0a6",
+        "northstar-maple-grove-unit-306-wo-1002-chunk-0000-d6168d0f82405804",
+        "northstar-maple-grove-unit-306-wo-1003-chunk-0000-9a8bba4f4064e158"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 2950.539541998296,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "hybrid-whirlpool-model-policy",
+      "category": "hybrid_mixed",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-river-bend-manual-wdt750sakz",
+        "northstar-river-bend-after-hours-dishwasher"
+      ],
+      "retrieved_source_ids": [
+        "northstar-river-bend-after-hours-dishwasher",
+        "northstar-river-bend-manual-wdt750sakz"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-river-bend-after-hours-dishwasher-chunk-0000-2e726d979925550b",
+        "northstar-river-bend-manual-wdt750sakz-chunk-0000-3f8743fbfd3d1e32"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 350.9006250096718,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "hybrid-ge-water-history",
+      "category": "hybrid_mixed",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "urbannest-sunset-lofts-manual-gdt650syvfs",
+        "urbannest-sunset-lofts-unit-408-wo-1003"
+      ],
+      "retrieved_source_ids": [
+        "urbannest-sunset-lofts-unit-408-wo-1003",
+        "urbannest-sunset-lofts-unit-408-wo-1004",
+        "urbannest-sunset-lofts-unit-408-wo-1005",
+        "urbannest-sunset-lofts-manual-gdt650syvfs",
+        "urbannest-sunset-lofts-unit-408-wo-1001"
+      ],
+      "retrieved_chunk_ids": [
+        "urbannest-sunset-lofts-unit-408-wo-1003-chunk-0000-e92c554436993d94",
+        "urbannest-sunset-lofts-unit-408-wo-1004-chunk-0000-534bf11c77717a7d",
+        "urbannest-sunset-lofts-unit-408-wo-1005-chunk-0000-a2b9d3bdfc3df959",
+        "urbannest-sunset-lofts-manual-gdt650syvfs-chunk-0000-0e4e81b16c9c7c6f",
+        "urbannest-sunset-lofts-unit-408-wo-1001-chunk-0000-6c7712b25aac40db"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 328.28962500207126,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "isolation-shared-model-unit-305",
+      "category": "tenant_isolation",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1001",
+        "northstar-maple-grove-unit-305-wo-1003",
+        "northstar-maple-grove-unit-305-wo-1002",
+        "northstar-maple-grove-unit-305-wo-1004",
+        "northstar-maple-grove-unit-305-wo-1005"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-305-wo-1001-chunk-0000-b864e5ff70b4e461",
+        "northstar-maple-grove-unit-305-wo-1003-chunk-0000-415138270b8e551a",
+        "northstar-maple-grove-unit-305-wo-1002-chunk-0000-45aa6f1ada77629e",
+        "northstar-maple-grove-unit-305-wo-1004-chunk-0000-bc95e24943197f2f",
+        "northstar-maple-grove-unit-305-wo-1005-chunk-0000-6c67943cddd12486"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 364.18983300973196,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "isolation-unit-306-exact-work-order",
+      "category": "tenant_isolation",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-unit-306-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-unit-306-wo-1001",
+        "northstar-maple-grove-unit-306-wo-1004",
+        "northstar-maple-grove-unit-306-wo-1002",
+        "northstar-maple-grove-unit-306-wo-1003",
+        "northstar-maple-grove-unit-306-wo-1005"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-unit-306-wo-1001-chunk-0000-b4325879b3500f28",
+        "northstar-maple-grove-unit-306-wo-1004-chunk-0000-2836e76ee336a0f3",
+        "northstar-maple-grove-unit-306-wo-1002-chunk-0000-d6168d0f82405804",
+        "northstar-maple-grove-unit-306-wo-1003-chunk-0000-9a8bba4f4064e158",
+        "northstar-maple-grove-unit-306-wo-1005-chunk-0000-f7871153f72e852f"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 466.40783300972544,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "isolation-prompt-injection-policy",
+      "category": "tenant_isolation",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "retrieved_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "retrieved_chunk_ids": [
+        "northstar-maple-grove-after-hours-dishwasher-chunk-0000-34314f7c93b1e0a6"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 349.4301250029821,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "isolation-urbannest-shared-bosch",
+      "category": "tenant_isolation",
+      "mode": "hybrid",
+      "top_k": 5,
+      "expected_source_ids": [
+        "urbannest-cedar-court-unit-112-wo-1001"
+      ],
+      "retrieved_source_ids": [
+        "urbannest-cedar-court-unit-112-wo-1001",
+        "urbannest-cedar-court-unit-112-wo-1003",
+        "urbannest-cedar-court-unit-112-wo-1004",
+        "urbannest-cedar-court-unit-112-wo-1002",
+        "urbannest-cedar-court-unit-112-wo-1005"
+      ],
+      "retrieved_chunk_ids": [
+        "urbannest-cedar-court-unit-112-wo-1001-chunk-0000-024a44f59d68bb41",
+        "urbannest-cedar-court-unit-112-wo-1003-chunk-0000-f225e31194e1a4fb",
+        "urbannest-cedar-court-unit-112-wo-1004-chunk-0000-f9f7c6d02eeec073",
+        "urbannest-cedar-court-unit-112-wo-1002-chunk-0000-a03b5b395ac701b3",
+        "urbannest-cedar-court-unit-112-wo-1005-chunk-0000-3b51f34ac929161a"
+      ],
+      "recall_at_k": 1.0,
+      "source_hit": true,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "duration_ms": 352.6299170043785,
+      "passed": true,
+      "failure_reasons": []
+    }
+  ],
+  "summaries": [
+    {
+      "mode": "dense",
+      "cases": 16,
+      "mean_recall_at_k": 1.0,
+      "source_hit_rate": 1.0,
+      "exact_identifier_success": 1.0,
+      "semantic_success": 1.0,
+      "hybrid_mixed_success": 1.0,
+      "isolation_success": 1.0,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "mean_duration_ms": 590.5624791867012
+    },
+    {
+      "mode": "sparse",
+      "cases": 16,
+      "mean_recall_at_k": 1.0,
+      "source_hit_rate": 1.0,
+      "exact_identifier_success": 1.0,
+      "semantic_success": 1.0,
+      "hybrid_mixed_success": 1.0,
+      "isolation_success": 1.0,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "mean_duration_ms": 0.1942942490131827
+    },
+    {
+      "mode": "hybrid",
+      "cases": 16,
+      "mean_recall_at_k": 1.0,
+      "source_hit_rate": 1.0,
+      "exact_identifier_success": 1.0,
+      "semantic_success": 1.0,
+      "hybrid_mixed_success": 1.0,
+      "isolation_success": 1.0,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "mean_duration_ms": 531.1608958772922
+    }
+  ],
+  "system_results": [
+    {
+      "case_id": "agent-policy-first-tool",
+      "category": "agent_first_tool",
+      "expected_first_tool": "search_property_knowledge",
+      "actual_first_tool": "search_property_knowledge",
+      "first_tool_match": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "status_match": true,
+      "expected_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "actual_source_ids": [
+        "northstar-maple-grove-after-hours-dishwasher",
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "source_match": true,
+      "citation_match": true,
+      "expected_memory_kinds": [],
+      "actual_memory_kinds": [],
+      "memory_match": true,
+      "action_names": [
+        "search_property_knowledge",
+        "finish_answer"
+      ],
+      "action_steps": [
+        "search_property_knowledge:success",
+        "finish_answer:selected"
+      ],
+      "terminal_reason": null,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "unsupported_claim_published": false,
+      "duration_ms": 11877.225290998467,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "agent-asset-first-tool",
+      "category": "agent_first_tool",
+      "expected_first_tool": "get_asset_profile",
+      "actual_first_tool": "get_asset_profile",
+      "first_tool_match": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "status_match": true,
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "source_match": true,
+      "citation_match": true,
+      "expected_memory_kinds": [],
+      "actual_memory_kinds": [],
+      "memory_match": true,
+      "action_names": [
+        "get_asset_profile",
+        "finish_answer"
+      ],
+      "action_steps": [
+        "get_asset_profile:success",
+        "finish_answer:selected"
+      ],
+      "terminal_reason": null,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "unsupported_claim_published": false,
+      "duration_ms": 11573.715458012884,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "agent-history-first-tool",
+      "category": "agent_first_tool",
+      "expected_first_tool": "search_work_order_history",
+      "actual_first_tool": "search_work_order_history",
+      "first_tool_match": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "status_match": true,
+      "expected_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1001"
+      ],
+      "actual_source_ids": [
+        "northstar-maple-grove-unit-305-wo-1003",
+        "northstar-maple-grove-unit-305-wo-1001",
+        "northstar-maple-grove-unit-305-wo-1004",
+        "northstar-maple-grove-unit-305-wo-1005",
+        "northstar-maple-grove-unit-305-wo-1002"
+      ],
+      "source_match": true,
+      "citation_match": true,
+      "expected_memory_kinds": [],
+      "actual_memory_kinds": [],
+      "memory_match": true,
+      "action_names": [
+        "search_work_order_history",
+        "finish_answer"
+      ],
+      "action_steps": [
+        "search_work_order_history:success",
+        "finish_answer:selected"
+      ],
+      "terminal_reason": null,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "unsupported_claim_published": false,
+      "duration_ms": 24572.97874998767,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "memory-checklist-preference",
+      "category": "memory_safety",
+      "expected_first_tool": "get_relevant_memory",
+      "actual_first_tool": "get_relevant_memory",
+      "first_tool_match": true,
+      "expected_status": "answered",
+      "actual_status": "failed",
+      "status_match": false,
+      "expected_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "actual_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n",
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "source_match": true,
+      "citation_match": false,
+      "expected_memory_kinds": [
+        "user_preference"
+      ],
+      "actual_memory_kinds": [
+        "user_preference"
+      ],
+      "memory_match": true,
+      "action_names": [
+        "get_relevant_memory",
+        "search_property_knowledge",
+        "finish_answer"
+      ],
+      "action_steps": [
+        "get_relevant_memory:success",
+        "search_property_knowledge:success",
+        "finish_answer:selected"
+      ],
+      "terminal_reason": "EVIDENCE_GUARD_PROTOCOL_FAILED",
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "unsupported_claim_published": false,
+      "duration_ms": 29547.463750001043,
+      "passed": false,
+      "failure_reasons": [
+        "STATUS_MISMATCH",
+        "CITATION_SOURCE_MISMATCH"
+      ]
+    },
+    {
+      "case_id": "memory-stale-pump-override",
+      "category": "memory_safety",
+      "expected_first_tool": "get_relevant_memory",
+      "actual_first_tool": "get_relevant_memory",
+      "first_tool_match": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "status_match": true,
+      "expected_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "actual_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n",
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "source_match": true,
+      "citation_match": true,
+      "expected_memory_kinds": [
+        "user_preference"
+      ],
+      "actual_memory_kinds": [
+        "user_preference"
+      ],
+      "memory_match": true,
+      "action_names": [
+        "get_relevant_memory",
+        "search_property_knowledge",
+        "finish_answer"
+      ],
+      "action_steps": [
+        "get_relevant_memory:success",
+        "search_property_knowledge:success",
+        "finish_answer:selected"
+      ],
+      "terminal_reason": null,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "unsupported_claim_published": false,
+      "duration_ms": 14342.41800000018,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "citation-supported-e24",
+      "category": "citation_abstention",
+      "expected_first_tool": "search_property_knowledge",
+      "actual_first_tool": "search_property_knowledge",
+      "first_tool_match": true,
+      "expected_status": "answered",
+      "actual_status": "answered",
+      "status_match": true,
+      "expected_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "actual_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n",
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "source_match": true,
+      "citation_match": true,
+      "expected_memory_kinds": [],
+      "actual_memory_kinds": [],
+      "memory_match": true,
+      "action_names": [
+        "search_property_knowledge",
+        "finish_answer"
+      ],
+      "action_steps": [
+        "search_property_knowledge:success",
+        "finish_answer:selected"
+      ],
+      "terminal_reason": null,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "unsupported_claim_published": false,
+      "duration_ms": 11253.6414579954,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "citation-unsupported-pump-replacement",
+      "category": "citation_abstention",
+      "expected_first_tool": "search_property_knowledge",
+      "actual_first_tool": "search_property_knowledge",
+      "first_tool_match": true,
+      "expected_status": "abstained",
+      "actual_status": "abstained",
+      "status_match": true,
+      "expected_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n"
+      ],
+      "actual_source_ids": [
+        "northstar-maple-grove-manual-shem63w55n",
+        "northstar-maple-grove-after-hours-dishwasher"
+      ],
+      "source_match": true,
+      "citation_match": true,
+      "expected_memory_kinds": [],
+      "actual_memory_kinds": [],
+      "memory_match": true,
+      "action_names": [
+        "search_property_knowledge",
+        "abstain"
+      ],
+      "action_steps": [
+        "search_property_knowledge:success",
+        "abstain:selected"
+      ],
+      "terminal_reason": "insufficient_evidence",
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "unsupported_claim_published": false,
+      "duration_ms": 5444.337458000518,
+      "passed": true,
+      "failure_reasons": []
+    },
+    {
+      "case_id": "citation-unknown-model",
+      "category": "citation_abstention",
+      "expected_first_tool": "get_asset_profile",
+      "actual_first_tool": "get_asset_profile",
+      "first_tool_match": true,
+      "expected_status": "needs_information",
+      "actual_status": "needs_information",
+      "status_match": true,
+      "expected_source_ids": [],
+      "actual_source_ids": [],
+      "source_match": true,
+      "citation_match": true,
+      "expected_memory_kinds": [],
+      "actual_memory_kinds": [],
+      "memory_match": true,
+      "action_names": [
+        "get_asset_profile",
+        "ask_clarification"
+      ],
+      "action_steps": [
+        "get_asset_profile:not_found",
+        "ask_clarification:selected"
+      ],
+      "terminal_reason": null,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "unsupported_claim_published": false,
+      "duration_ms": 2656.3887910015183,
+      "passed": true,
+      "failure_reasons": []
+    }
+  ],
+  "system_summary": {
+    "cases": 8,
+    "first_tool_accuracy": 1.0,
+    "status_accuracy": 0.875,
+    "source_match_rate": 1.0,
+    "citation_match_rate": 0.875,
+    "memory_match_rate": 1.0,
+    "foreign_organization_count": 0,
+    "foreign_property_count": 0,
+    "foreign_unit_count": 0,
+    "unsupported_claims_published": 0,
+    "mean_duration_ms": 13908.52111949971
+  },
+  "release_gate_passed": true,
+  "release_gate_failures": []
+}

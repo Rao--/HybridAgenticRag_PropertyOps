@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "manuals": [
+    {
+      "document_id": "manufacturer-bosch-shem63w55n-operating-instructions-v1",
+      "manufacturer": "Bosch",
+      "models": [
+        "SHEM63W55N"
+      ],
+      "title": "Bosch SHEM63W55N Operating Instructions",
+      "document_number": "9001238146_A",
+      "source_type": "manufacturer_manual",
+      "source_url": "https://media3.bosch-home.com/Documents/9001238146_A.pdf",
+      "support_url": "https://www.bosch-home.com/us/en/product/SHEM63W55N",
+      "local_path": "datasets/manufacturer_manuals/files/bosch-shem63w55n-operating-instructions.pdf",
+      "sha256": "cad28167a27485f11ddfc92a3854205bfaa6f08084d8dd3af59c30a515101335",
+      "size_bytes": 6614287,
+      "page_count": 88,
+      "identity_markers": [
+        "SHEM63W55N"
+      ],
+      "access_rule": "requires_authorized_asset_model"
+    },
+    {
+      "document_id": "manufacturer-ge-gdt650syvfs-owners-manual-v1",
+      "manufacturer": "GE Appliances",
+      "models": [
+        "GDT650SYVFS"
+      ],
+      "title": "GE GDT650SYVFS Owner's Manual",
+      "document_number": "49-4000283 Rev 8",
+      "source_type": "manufacturer_manual",
+      "source_url": "https://images.salsify.com/image/upload/s---cICc_Tn--/5fb2828e0d05a23804bd46dc2e7fdb4e1117ef28.pdf",
+      "support_url": "https://products.geappliances.com/appliance/gea-specs/GDT650SYVFS/support",
+      "local_path": "datasets/manufacturer_manuals/files/ge-gdt650syvfs-owners-manual.pdf",
+      "sha256": "1030516924ee57467f29a9dc7b5da552e4b0607aaf24013f4fa01a32b0eed562",
+      "size_bytes": 11970092,
+      "page_count": 78,
+      "identity_markers": [
+        "49-4000283 Rev 8"
+      ],
+      "access_rule": "requires_authorized_asset_model"
+    }
+  ]
+}

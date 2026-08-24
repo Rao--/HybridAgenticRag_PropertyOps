@@ -1,0 +1,50 @@
+{
+  "release_gate_passed": true,
+  "release_gate_failures": [],
+  "top_k": 8,
+  "summaries": [
+    {
+      "mode": "dense",
+      "cases": 16,
+      "mean_recall_at_k": 1.0,
+      "source_hit_rate": 1.0,
+      "exact_identifier_success": 1.0,
+      "semantic_success": 1.0,
+      "hybrid_mixed_success": 1.0,
+      "isolation_success": 1.0,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "mean_duration_ms": 358.01715118577704
+    },
+    {
+      "mode": "sparse",
+      "cases": 16,
+      "mean_recall_at_k": 1.0,
+      "source_hit_rate": 1.0,
+      "exact_identifier_success": 1.0,
+      "semantic_success": 1.0,
+      "hybrid_mixed_success": 1.0,
+      "isolation_success": 1.0,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "mean_duration_ms": 0.18220037509308895
+    },
+    {
+      "mode": "hybrid",
+      "cases": 16,
+      "mean_recall_at_k": 1.0,
+      "source_hit_rate": 1.0,
+      "exact_identifier_success": 1.0,
+      "semantic_success": 1.0,
+      "hybrid_mixed_success": 1.0,
+      "isolation_success": 1.0,
+      "foreign_organization_count": 0,
+      "foreign_property_count": 0,
+      "foreign_unit_count": 0,
+      "mean_duration_ms": 390.09947912290954
+    }
+  ],
+  "failed_cases": []
+}

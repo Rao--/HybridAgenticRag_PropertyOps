@@ -1,0 +1,13 @@
+.env
+.venv/
+.venv-py39-backup-*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store
+tmp/
+logs/
+docs/learning-log.md
+datasets/manufacturer_manuals/files/*.pdf
