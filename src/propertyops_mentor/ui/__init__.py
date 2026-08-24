@@ -29,6 +29,7 @@ from propertyops_mentor.ui.trace_canvas import (
     LiveTraceEventView,
     event_node,
     render_agentic_canvas,
+    render_technical_stack_canvas,
 )
 
 __all__ = [
@@ -52,4 +53,5 @@ __all__ = [
     "load_evaluation_dashboard",
     "load_observability_dashboard",
     "render_agentic_canvas",
+    "render_technical_stack_canvas",
 ]

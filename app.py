@@ -25,6 +25,7 @@ from propertyops_mentor.ui import (  # noqa: E402
     load_observability_dashboard,
     event_node,
     render_agentic_canvas,
+    render_technical_stack_canvas,
 )
 from propertyops_mentor.ui.styles import OPERATIONS_CSS  # noqa: E402
 
@@ -52,7 +53,11 @@ def operations_service() -> LiveOperationsService:
     return LiveOperationsService(REPOSITORY_ROOT, environment)
 
 
-def configured_model_names() -> tuple[str | None, str | None]:
+def configured_model_names() -> tuple[
+    str | None,
+    str | None,
+    str | None,
+]:
     """Read safe display-only model names without initializing live services."""
 
     environment = dotenv_values(REPOSITORY_ROOT / ".env")
@@ -60,7 +65,8 @@ def configured_model_names() -> tuple[str | None, str | None]:
     verifier_model = (
         environment.get("NEBIUS_EVIDENCE_GUARD_MODEL") or agent_model
     )
-    return agent_model, verifier_model
+    embedding_model = environment.get("NEBIUS_EMBEDDING_MODEL")
+    return agent_model, verifier_model, embedding_model
 
 
 def topbar(context) -> None:
@@ -421,7 +427,7 @@ def render_observability_screen() -> None:
         else "HEALTHY"
     )
     telemetry_class = "attention" if telemetry_health == "ATTENTION" else "healthy"
-    agent_model, verifier_model = configured_model_names()
+    agent_model, verifier_model, embedding_model = configured_model_names()
 
     with st.container(key="observability_workspace", border=False):
         st.markdown(
@@ -554,6 +560,21 @@ def render_observability_screen() -> None:
             render_assistant_response(
                 OperationResponseView.model_validate(stored_response)
             )
+
+        st.markdown(
+            """
+            <div class="observability-heading stack-heading"><span>Technical implementation map</span><h2>See the technology behind every protected transition.</h2><p>The live journey above explains request behavior. This static map identifies the concrete runtime and supporting services that implement it.</p></div>
+            """,
+            unsafe_allow_html=True,
+        )
+        st.markdown(
+            render_technical_stack_canvas(
+                agent_model=agent_model,
+                verifier_model=verifier_model,
+                embedding_model=embedding_model,
+            ),
+            unsafe_allow_html=True,
+        )
 
         posture_column, outcome_column = st.columns([1.17, 0.83], gap="medium")
         with posture_column:

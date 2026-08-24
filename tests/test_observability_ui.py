@@ -12,6 +12,7 @@ from propertyops_mentor.ui.trace_canvas import (
     LiveTraceEventView,
     active_edges,
     render_agentic_canvas,
+    render_technical_stack_canvas,
 )
 
 
@@ -192,6 +193,9 @@ def test_observability_screen_renders_live_architecture_without_content() -> Non
     assert "No prompt or document text retained" in rendered
     assert "Run a traced request" in rendered
     assert "BOUNDED AGENT LOOP" in rendered
+    assert "Technical implementation map" in rendered
+    assert "PROTECTED RUNTIME PATH" in rendered
+    assert "Static map · no additional model calls" in rendered
     assert len(app.selectbox) == 0
     assert "Trace request" in {button.label for button in app.button}
 
@@ -242,6 +246,40 @@ def test_canvas_shows_real_agentic_rag_fanout_and_return_loop() -> None:
     assert "Verifier LLM" in rendered
     assert "DeepSeek V4 Flash" in rendered
     assert "1 verifier call maximum" in rendered
+
+
+def test_technical_stack_canvas_names_runtime_and_bounded_support() -> None:
+    rendered = render_technical_stack_canvas(
+        agent_model="Qwen/Qwen3-30B-A3B-Instruct-2507",
+        verifier_model="deepseek-ai/DeepSeek-V4-Flash-0731",
+        embedding_model="Qwen/Qwen3-Embedding-8B",
+    )
+
+    assert "Streamlit UI" in rendered
+    assert "Python · Pydantic" in rendered
+    assert "LangChain · Qwen3 30B" in rendered
+    assert "Pinecone" in rendered
+    assert "Qwen3 Embedding 8B" in rendered
+    assert "BM25" in rendered
+    assert "RRF" in rendered
+    assert "Nebius · DeepSeek V4 Flash" in rendered
+    assert "Mem0" in rendered
+    assert "JSONL traces" in rendered
+    assert "Pytest + RAG evaluations" in rendered
+    assert "no additional model calls" in rendered
+    for brand in (
+        "streamlit",
+        "python",
+        "pydantic",
+        "langchain",
+        "mem0",
+        "nebius",
+        "pinecone",
+        "pytest",
+    ):
+        assert f'id="brand-{brand}"' in rendered
+        assert f'href="#brand-{brand}"' in rendered
+    assert "https://" not in rendered
 
 
 def test_canvas_denial_stops_at_guard_without_activating_agent() -> None:
