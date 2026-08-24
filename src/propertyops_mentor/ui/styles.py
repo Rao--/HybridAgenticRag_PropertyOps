@@ -151,6 +151,8 @@ html, body, [class*="css"] {
 
 .context-rail {
   position: relative;
+  display: flex;
+  flex-direction: column;
   border-radius: 26px;
   padding: 23px;
   background: linear-gradient(155deg, rgba(14, 53, 61, .97), rgba(17, 77, 72, .96));
@@ -192,7 +194,8 @@ html, body, [class*="css"] {
 .security-detail { color: rgba(222,246,240,.48); font-size: 9px; margin-top: 2px; }
 
 .rail-footer {
-  position: absolute; left: 23px; right: 23px; bottom: 22px;
+  position: relative; left: auto; right: auto; bottom: auto;
+  margin-top: auto;
   padding-top: 17px; border-top: 1px solid rgba(255,255,255,.09);
   color: rgba(229,248,243,.55); font-size: 10px; line-height: 1.55;
 }
@@ -508,7 +511,7 @@ div[data-testid="stButton"] > button:hover {
   .ops-topbar { align-items:flex-start; }
   .profile-text, .protection-pill { display:none; }
   .context-rail { min-height:auto; margin-bottom:14px; }
-  .rail-footer { position:relative; left:auto; right:auto; bottom:auto; margin-top:22px; }
+  .rail-footer { margin-top:22px; }
   .workspace-card, .st-key-operations_workspace { min-height:540px; padding:24px 20px; }
   .trace-grid { grid-template-columns:1fr 1fr; }
   .evaluation-hero { align-items:flex-start; flex-direction:column; }

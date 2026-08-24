@@ -192,6 +192,21 @@ def test_operations_screen_keeps_chat_in_a_rounded_scrollable_viewport() -> None
     assert "scrollbar-width: thin" in styles
 
 
+def test_context_rail_footer_stays_in_normal_flow() -> None:
+    styles = (
+        REPOSITORY_ROOT
+        / "src/propertyops_mentor/ui/styles.py"
+    ).read_text(encoding="utf-8")
+    context_rail_rule = styles.split(".context-rail {", 1)[1].split("}", 1)[0]
+    rail_footer_rule = styles.split(".rail-footer {", 1)[1].split("}", 1)[0]
+
+    assert "display: flex" in context_rail_rule
+    assert "flex-direction: column" in context_rail_rule
+    assert "position: relative" in rail_footer_rule
+    assert "position: absolute" not in rail_footer_rule
+    assert "margin-top: auto" in rail_footer_rule
+
+
 def test_question_form_clears_after_each_submission() -> None:
     app_source = (REPOSITORY_ROOT / "app.py").read_text(encoding="utf-8")
 
