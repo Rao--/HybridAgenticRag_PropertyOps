@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import html
+import re
 from collections.abc import Sequence
 from typing import Optional
 
@@ -198,11 +200,39 @@ def _node(
     """
 
 
-def render_agentic_canvas(events: Sequence[LiveTraceEventView]) -> str:
+def _model_display_name(configured: Optional[str], fallback: str) -> str:
+    """Return a compact, HTML-safe model family label for the SVG."""
+
+    if not configured:
+        return fallback
+    model_name = configured.rsplit("/", 1)[-1]
+    known_families = (
+        (r"Qwen3-30B", "Qwen3 30B"),
+        (r"DeepSeek-V4-Flash", "DeepSeek V4 Flash"),
+    )
+    for pattern, label in known_families:
+        if re.search(pattern, model_name, flags=re.IGNORECASE):
+            return label
+    compact = re.sub(r"-(?:Instruct-)?\d{4}$", "", model_name)
+    compact = compact.replace("-", " ")
+    return html.escape(compact[:24], quote=True)
+
+
+def render_agentic_canvas(
+    events: Sequence[LiveTraceEventView],
+    *,
+    agent_model: Optional[str] = None,
+    verifier_model: Optional[str] = None,
+) -> str:
     """Render one content-free journey with a signal on the latest real edge."""
 
     active = active_edges(events)
     active_set = set(active)
+    agent_model_label = _model_display_name(agent_model, "Agent model")
+    verifier_model_label = _model_display_name(
+        verifier_model or agent_model,
+        "Verifier model",
+    )
     paths = (
         _path("question_scope", "M145 290 L190 290", active_set)
         + _path("scope_guard", "M310 290 L340 290", active_set)
@@ -230,7 +260,7 @@ def render_agentic_canvas(events: Sequence[LiveTraceEventView]) -> str:
         _node("question", 85, 290, "Question", "operator input", events, width=120)
         + _node("scope", 250, 290, "Identity + scope", "trusted context", events, width=125)
         + _node("guard", 400, 290, "Request guard", "authorize intent", events, width=120)
-        + _node("agent", 585, 290, "AGENT", "controller", events, width=108, height=108)
+        + _node("agent", 585, 290, "AGENT LLM", agent_model_label, events, width=108, height=108)
         + _node("memory", 470, 95, "Memory", "preferences only", events, width=116)
         + _node("asset", 700, 95, "Asset catalog", "structured truth", events, width=122)
         + _node("knowledge", 750, 410, "Knowledge", "manuals + policy", events, width=110)
@@ -238,7 +268,7 @@ def render_agentic_canvas(events: Sequence[LiveTraceEventView]) -> str:
         + _node("dense", 885, 410, "Dense", "semantic", events, width=82)
         + _node("sparse", 885, 505, "Sparse", "BM25 exact", events, width=82)
         + _node("fusion", 1040, 455, "Fusion", "hybrid rank", events, width=92)
-        + _node("evidence", 1075, 255, "Evidence guard", "claim support", events, width=126)
+        + _node("evidence", 1075, 255, "Verifier LLM", verifier_model_label, events, width=150)
         + _node("answer", 1260, 200, "Grounded answer", "citations", events, width=132)
         + _node("withhold", 1260, 345, "Safe outcome", "clarify / withhold", events, width=132)
         + _node("denied", 250, 545, "Access denied", "no downstream call", events, width=130)
@@ -246,7 +276,7 @@ def render_agentic_canvas(events: Sequence[LiveTraceEventView]) -> str:
     correlation = events[-1].correlation_id if events else "waiting-for-request"
     return f"""
     <section class="agentic-canvas-shell">
-      <div class="canvas-meta"><span>Correlation</span><code>{correlation}</code><b>6 steps · 4 tool calls · 1 verifier call maximum</b></div>
+      <div class="canvas-meta"><span>Correlation</span><code>{correlation}</code><b>{agent_model_label} agent · {verifier_model_label} verifier · 1 verifier call maximum</b></div>
       <svg class="agentic-canvas" viewBox="0 0 1360 620" role="img" aria-label="Bounded agentic RAG request flow">
         <defs>
           <marker id="journey-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" /></marker>

@@ -52,6 +52,17 @@ def operations_service() -> LiveOperationsService:
     return LiveOperationsService(REPOSITORY_ROOT, environment)
 
 
+def configured_model_names() -> tuple[str | None, str | None]:
+    """Read safe display-only model names without initializing live services."""
+
+    environment = dotenv_values(REPOSITORY_ROOT / ".env")
+    agent_model = environment.get("NEBIUS_CHAT_MODEL")
+    verifier_model = (
+        environment.get("NEBIUS_EVIDENCE_GUARD_MODEL") or agent_model
+    )
+    return agent_model, verifier_model
+
+
 def topbar(context) -> None:
     st.markdown(
         f"""
@@ -410,6 +421,7 @@ def render_observability_screen() -> None:
         else "HEALTHY"
     )
     telemetry_class = "attention" if telemetry_health == "ATTENTION" else "healthy"
+    agent_model, verifier_model = configured_model_names()
 
     with st.container(key="observability_workspace", border=False):
         st.markdown(
@@ -464,7 +476,12 @@ def render_observability_screen() -> None:
         trace_status_slot = st.empty()
         canvas_slot = st.empty()
         canvas_slot.markdown(
-            render_agentic_canvas(stored_events), unsafe_allow_html=True
+            render_agentic_canvas(
+                stored_events,
+                agent_model=agent_model,
+                verifier_model=verifier_model,
+            ),
+            unsafe_allow_html=True,
         )
 
         if trace_submitted and traced_question.strip():
@@ -487,7 +504,11 @@ def render_observability_screen() -> None:
                     unsafe_allow_html=True,
                 )
                 canvas_slot.markdown(
-                    render_agentic_canvas(tuple(captured_events)),
+                    render_agentic_canvas(
+                        tuple(captured_events),
+                        agent_model=agent_model,
+                        verifier_model=verifier_model,
+                    ),
                     unsafe_allow_html=True,
                 )
 

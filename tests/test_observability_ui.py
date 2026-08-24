@@ -224,7 +224,11 @@ def test_canvas_shows_real_agentic_rag_fanout_and_return_loop() -> None:
         trace_event("retrieval.fusion", "reciprocal_rank_fusion"),
     )
 
-    rendered = render_agentic_canvas(events)
+    rendered = render_agentic_canvas(
+        events,
+        agent_model="Qwen/Qwen3-30B-A3B-Instruct-2507",
+        verifier_model="deepseek-ai/DeepSeek-V4-Flash-0731",
+    )
 
     assert active_edges(events) == ("dense_fusion", "sparse_fusion")
     assert "PLAN → ACT → OBSERVE → DECIDE" in rendered
@@ -233,6 +237,11 @@ def test_canvas_shows_real_agentic_rag_fanout_and_return_loop() -> None:
     assert 'id="sparse_fusion" class="journey-line active"' in rendered
     assert "preferences only" in rendered
     assert "structured truth" in rendered
+    assert "AGENT LLM" in rendered
+    assert "Qwen3 30B" in rendered
+    assert "Verifier LLM" in rendered
+    assert "DeepSeek V4 Flash" in rendered
+    assert "1 verifier call maximum" in rendered
 
 
 def test_canvas_denial_stops_at_guard_without_activating_agent() -> None:
